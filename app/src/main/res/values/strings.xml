@@ -1,3 +1,34 @@
 <resources>
     <string name="app_name">Shoutbox</string>
+
+    <!-- Stany listy -->
+    <string name="messages_loading">Pobieranie wiadomości…</string>
+    <string name="messages_empty">Brak wiadomości</string>
+    <string name="messages_error">Nie udało się pobrać wiadomości.\nSprawdź połączenie z internetem.</string>
+    <string name="retry">Spróbuj ponownie</string>
+
+    <!-- Czas względny -->
+    <string name="just_now">przed chwilą</string>
+    <string name="date_unknown">nieznana data</string>
+
+    <plurals name="minutes_ago">
+        <item quantity="one">%d minutę temu</item>
+        <item quantity="few">%d minuty temu</item>
+        <item quantity="many">%d minut temu</item>
+        <item quantity="other">%d minuty temu</item>
+    </plurals>
+
+    <plurals name="hours_ago">
+        <item quantity="one">%d godzinę temu</item>
+        <item quantity="few">%d godziny temu</item>
+        <item quantity="many">%d godzin temu</item>
+        <item quantity="other">%d godziny temu</item>
+    </plurals>
+
+    <plurals name="days_ago">
+        <item quantity="one">%d dzień temu</item>
+        <item quantity="few">%d dni temu</item>
+        <item quantity="many">%d dni temu</item>
+        <item quantity="other">%d dnia temu</item>
+    </plurals>
 </resources>

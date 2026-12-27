@@ -128,11 +128,6 @@ fun ShoutboxApp() {
 }
 
 @Composable
-fun MessagesScreen() {
-    Text("Lista wiadomości", modifier = Modifier.padding(16.dp))
-}
-
-@Composable
 fun SettingsScreen(currentLogin: String?, onSave: (String) -> Unit) {
     // Pole wypełnione bieżącym loginem (puste przy pierwszym uruchomieniu)
     var text by rememberSaveable { mutableStateOf(currentLogin ?: "") }
